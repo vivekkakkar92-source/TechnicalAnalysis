@@ -1,0 +1,9 @@
+Source: Yahoo Finance historical daily OHLCV through quantmod::getSymbols(src="yahoo").
+Retrieved and executed: 2026-12-02.
+Symbols: AAPL, MSFT, IBM.
+Requested range: 2015-01-01 inclusive to 2016-01-01 exclusive.
+Observed range: 2015-01-02 to 2015-12-31; 252 rows per symbol.
+Fields: Date, Open, High, Low, Close, Volume, Adjusted.
+Analysis uses Close; Adjusted is retained but not used.
+CSV files cache the actual Yahoo response. The archive option reads those exact files.
+Historical values may be revised by the provider. These are not current market quotes.

@@ -1,0 +1,47 @@
+PASS 01: SMA known windows
+PASS 02: SMA full-window boundary
+PASS 03: SMA period one
+PASS 04: SMA invalid periods
+PASS 05: SMA missing window propagation
+PASS 06: EMA known recurrence
+PASS 07: EMA period one and singleton
+PASS 08: EMA rejects missing input
+PASS 09: MACD independent short sequence
+PASS 10: MACD signal independent recurrence
+PASS 11: MACD histogram identity
+PASS 12: MACD invalid ordering
+PASS 13: Population SD known answer
+PASS 14: SD singleton and constant
+PASS 15: SD rejects invalid input
+PASS 16: Regression exact slope and local intercept
+PASS 17: Regression pseudocode window length
+PASS 18: Regression fitted values
+PASS 19: Regression offset boundaries
+PASS 20: Regression invalid/degenerate windows
+PASS 21: RSI seed and Wilder update
+PASS 22: RSI increasing/decreasing/flat
+PASS 23: RSI insufficient history
+PASS 24: StochRSI K matches independent adjacent averages
+PASS 25: StochRSI D and compact lengths
+PASS 26: StochRSI flat range defined as unavailable
+PASS 27: StochRSI insufficient RSI sample
+PASS 28: StochRSI invalid smoothing
+PASS 29: Crossover equality and both directions
+PASS 30: Crossunder equality and type
+PASS 31: Cross functions short and missing inputs
+PASS 32: Cross functions reject unequal lengths
+PASS 33: Three archival OHLCV frames
+PASS 34: Inclusive Q4 date filter
+PASS 35: AAPL date alignment and SMA
+PASS 36: AAPL RSI/Stoch bounds
+PASS 37: AAPL weekly/monthly aggregation
+PASS 38: AAPL next-session execution and causal decisions
+PASS 39: MSFT date alignment and SMA
+PASS 40: MSFT RSI/Stoch bounds
+PASS 41: MSFT weekly/monthly aggregation
+PASS 42: MSFT next-session execution and causal decisions
+PASS 43: IBM date alignment and SMA
+PASS 44: IBM RSI/Stoch bounds
+PASS 45: IBM weekly/monthly aggregation
+PASS 46: IBM next-session execution and causal decisions
+ALL 46 CHECKS PASSED

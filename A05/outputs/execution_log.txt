@@ -1,0 +1,17 @@
+ Symbol Rows    Close     SMA20     EMA20        MACD     Signal   Histogram
+   AAPL  252  26.3150  27.80463  27.57335 -0.64991757 -0.5581280 -0.09178958
+   MSFT  252  55.4800  55.41400  55.32137  0.59949707  0.6517382 -0.05224110
+    IBM  252 131.5679 131.65105 131.86481 -0.06835096 -0.3333577  0.26500673
+    RSI14    StochK    StochD PopulationSD RegressionSlope BuyDecisions
+ 33.97251 0.2460668 0.2451877     1.917072     -0.16481492            4
+ 53.36267 0.5814054 0.5942378     4.310941      0.04205192            3
+ 48.58524 0.6503430 0.6467188    11.030296     -0.02565131            8
+ SellDecisions OpenPosition
+             4        FALSE
+             3        FALSE
+             7         TRUE
+Screen matches: None 
+Q4 rows: 64 64 64 
+Weekly rows: 53 53 53 
+Monthly rows: 12 12 12 
+AAPL first Open EMA20: 27.8475 
